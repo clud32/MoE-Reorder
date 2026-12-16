@@ -1,0 +1,13 @@
+# 工作副本、原始运行数据与私有交接件
+/scratch/
+/.local/
+/.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.cubin
+*.pt
+*.safetensors
